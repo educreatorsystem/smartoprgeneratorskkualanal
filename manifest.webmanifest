@@ -1,0 +1,20 @@
+{
+  "name": "SMART OPR GENERATOR — SEKOLAH KEBANGSAAN KUALA NAL",
+  "short_name": "OPR SK Kuala Nal",
+  "description": "Sistem Jana OPR 5 Templat dan Kalendar Program SK Kuala Nal",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0a3651",
+  "lang": "ms",
+  "icons": [
+    {
+      "src": "https://iili.io/oI01E79.md.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
